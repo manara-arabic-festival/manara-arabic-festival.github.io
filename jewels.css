@@ -1,0 +1,38 @@
+.plate{display:block;aspect-ratio:1;clip-path:inset(.45%);width:100%;flex:none}
+.museum.exhibition .shelves button .plate{width:clamp(50px,5vw,74px);border-radius:50%;clip-path:circle(48%);box-shadow:0 0 0 1px #cdac67}
+.museum.exhibition .showpiece{text-align:center;background:radial-gradient(ellipse,#17414a,transparent 73%)}
+.night .museum.exhibition button.panel17{position:relative;display:block;padding:4px;width:100%;max-width:486px;margin:auto;overflow:hidden;background:#04232a;border:1px solid #b99354;border-radius:19px;box-shadow:0 12px 26px #0005,inset 0 0 0 3px #12252b}
+.panel17 .plate{border-radius:15px}
+.panel17 span:last-child,.legend17{position:absolute;bottom:12px;right:50%;transform:translateX(50%);white-space:nowrap;padding:5px 15px;border-radius:30px;border:1px solid #dabb7a99;background:#061a22e8;color:#ffe8b5;font-size:14px}
+.label17{margin:13px 0}
+.label17 strong{font:700 25px/1.6 var(--lesson);color:#ffdda2}
+body .museum.exhibition .label17 small,.detail17 small{font-size:14px;color:#bad3d9}
+body .museum.exhibition .magic{min-height:0;display:block;border-radius:15px;padding:10px;background:#071e27}
+body .museum.exhibition .magic strong{font-size:clamp(24px,2vw,32px);line-height:1.7}
+body .museum.exhibition .magic p{margin:0;line-height:1.7;color:#fff}
+.miniArt{aspect-ratio:1;height:100%;max-width:100%;min-height:0;display:grid;place-items:center;overflow:hidden}
+.visual:has(.miniArt){background:#04232a;display:flex;justify-content:center;align-items:center}
+.detail17{background:#08262e;color:#fff8e4;padding:16px;width:min(96vw,720px);border:1px solid #d5b269;border-radius:22px;text-align:center;max-height:94dvh;overscroll-behavior:contain}
+.detail17::backdrop{background:#020f17de;backdrop-filter:blur(6px)}
+.detail17>div:not(.miniArt),.tones17{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.detail17 button{color:#ffe9b9;background:#143b44;border-color:#af955f;padding:7px 12px;font-size:15px}
+.detail17>strong,.detail17 strong{color:#ffdc96;font:700 24px var(--lesson)}
+.detail17 p{font:700 22px/1.75 var(--lesson);margin:8px auto}
+.detail17 canvas,.detail17 .miniArt{display:block;width:min(100%,57dvh);height:auto;margin:8px auto;border-radius:15px;overflow:hidden}
+.detail17 canvas{cursor:grab;touch-action:none;background:radial-gradient(ellipse at 50% 64%,#020f14,#12434a 48%,#061922)}
+.tones17{justify-content:center;margin:8px auto;flex-wrap:wrap}
+.tones17 button:before{content:'';display:inline-block;width:12px;height:12px;background:#16bfb4;border-radius:50%;margin-left:6px;border:1px solid #c9a359}
+.tones17 button:nth-child(2):before{background:#bd2447}
+.tones17 button:nth-child(3):before{background:#378954}
+.model.enamel{background:radial-gradient(ellipse,#19505b 0%,#061921 70%);border:1px solid #a38852;border-radius:22px}
+.model.enamel .scene{opacity:.16}
+.model.enamel canvas{filter:drop-shadow(0 9px 9px #0009);width:70%}
+@media(max-width:740px){
+body .museum.exhibition .shelves button{flex-direction:column;font-size:13px;line-height:1.55}
+.museum.exhibition .shelves button .plate{width:54px}
+.museum.exhibition .panel17{max-width:390px}
+body .museum.exhibition .shelves.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+body .museum .tones17 button{padding:6px 9px;font-size:14px}
+.detail17{padding:10px}
+.legend17{font-size:11px;bottom:5px}
+}

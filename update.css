@@ -1,0 +1,40 @@
+.passwrap{max-width:1320px;margin:0 auto 12px;padding:0 4%;display:flex;justify-content:flex-end}
+#pass,.passbox button:not(.gold),.passbox select,.passbox input,.compare select,.dial{background:#112f3a;color:#ffe0a6;border:1px solid #bf9c575e;border-radius:14px;padding:9px 16px}
+#pass{font-size:15px;min-height:42px}
+#pass:before{content:"✦";margin-left:10px}
+.passbox{background:linear-gradient(135deg,#143746,#061a28);width:min(94%,570px);max-height:90dvh;color:#fff9ef;padding:clamp(16px,4vw,32px);border:1px solid #b39456;border-radius:22px;line-height:1.85}
+.passbox::backdrop{background:#031320d6;backdrop-filter:blur(4px)}
+.passbox :is(h2,h3,.code),.dial h2{color:#ffdc92}
+.passbox input,.passbox select,.compare select{font:inherit;max-width:100%;min-width:0;color-scheme:dark}
+.passbox input{width:100%;display:block;color:white}
+.passbox form,.seals,.duo,.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end}
+.passbox form label{grid-column:1/-1}
+#oldPass button,.seals div:last-child{grid-column:1/-1}
+.passbox hr{border:0;border-top:1px solid #ffdc9233;margin:1em 0}
+.seals div{border-radius:14px;background:#ffffff09;padding:10px;border:1px dashed #ffffff36;height:100%}
+.seals small,#localNote{color:#cee1df;font-size:14px}
+.seals .earned,.code{background:#b387302b;border:1px solid #e8b867;color:#ffdc92}
+.code{display:inline-block;padding:0 12px;border-radius:9px;letter-spacing:3px!important;font-size:23px}
+.treasure{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.game .treasure button,.game .duo button{font-size:clamp(17px,3vw,22px);padding:12px 2px;width:100%;min-height:64px;margin:0;overflow-wrap:anywhere}
+.duo>div{display:grid;gap:7px}
+.game button.found{color:#12232b!important;background:#f8d18b!important;opacity:1!important}
+.game .source{line-height:2}
+#hint,#tip{line-height:2}
+#hint button{margin-top:14px}
+.night .museum .cases button:last-child{grid-column:1/-1}
+.cases button:last-child .framed{aspect-ratio:auto;height:155px}
+.scene.s6{background:url(station-hikma.webp) center 45%/cover}
+.itinerary{grid-template-columns:repeat(7,minmax(0,1fr))}
+.dial{margin-block:16px;text-align:center}
+.dial svg{display:block;width:min(100%,540px);margin:auto}
+.dial input{width:90%;display:block;margin:auto;accent-color:#72e3c7}
+.dial output{direction:ltr;unicode-bidi:isolate}
+.compare img{display:block;width:100%;border-radius:0;object-fit:contain;height:40vh;margin-block:10px}
+.compare select{width:100%;padding:6px}
+.compare{align-items:start}
+.compare p{font-size:15px}
+body .storySelect{margin-block:14px}
+.storySelect button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #ffdc92}
+@media(max-width:900px){.itinerary{grid-template-columns:repeat(3,minmax(0,1fr))}.mnav{flex-wrap:wrap}.treasure button{font-size:16px!important}.shelves:not(.four){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){.passwrap{justify-content:center;margin:0 auto 9px}#pass{padding:4px 14px}.game .treasure{grid-template-columns:repeat(2,minmax(0,1fr))}.passbox form{grid-template-columns:1fr}.passbox button{padding:8px}.compare img{height:28vh}.museum .caseView article,.shelves>button,.magic,.game{min-width:0;overflow-wrap:anywhere}}

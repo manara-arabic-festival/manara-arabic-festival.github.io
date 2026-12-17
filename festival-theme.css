@@ -1,0 +1,102 @@
+/* One gallery-inspired color palette for every wing of the festival.
+   The museum itself retains its established styling. The illustrations,
+   manuscripts, card designs, and drawing paper keep their original colors. */
+body:not(.night) {
+  --navy:#eff4f5; --navy-deep:#091a24; --ink:#f7f3e8;
+  --muted-text:#c0d0d5; --surface:#122e39; --edge:#3b5863;
+  --teal:#70d9c9; --elev:0 12px 30px #0003;
+  --gallery-panel:#112a36; --gallery-inset:#0d222c;
+  --gallery-raised:#193843; --gallery-border:#3b5863;
+  --gallery-gold:#f4d18c; --gallery-muted:#c0d0d5;
+  background:radial-gradient(ellipse at 90% 0,#173c52 0,#0a202b 46%,#071923 100%);
+  color:#f7f3e8;min-height:100vh;
+  color-scheme:dark;
+}
+body:not(.night) header {margin-bottom:10px;}
+body:not(.night) .brand {color:#fff;}
+body:not(.night) .brand small {color:#cad7db;}
+body:not(.night) nav {border-color:#35505b;background:#0e2732;}
+body:not(.night) nav button:not(.gold) {color:#d5e3e7;background:transparent;}
+body:not(.night) nav button.active {
+  color:#1b2b3c!important;background:#f2d392!important;
+}
+body:not(.night) nav button:not(.gold):hover:not(.active) {background:#24414d;color:#fff;}
+body:not(.night) footer {border-color:#344b55;color:#b9c9d1;}
+body:not(.night) small,body:not(.night) .hint {color:var(--gallery-muted);}
+body:not(.night) .tiny {color:var(--gallery-gold);}
+body:not(.night) button:not(.gold),body:not(.night) input:not([type=range]),
+body:not(.night) select,body:not(.night) textarea {
+  background:#193541;color:#f7f3e8;border-color:#46636e;
+}
+body:not(.night) input::placeholder,body:not(.night) textarea::placeholder {
+  color:#b5c8cf;opacity:1;
+}
+body:not(.night) button:not(.gold):hover:not(:disabled) {
+  border-color:#d4b377;color:#ffe5ad;background-color:#244551;
+}
+body:not(.night) button:focus-visible,body:not(.night) input:focus-visible,
+body:not(.night) select:focus-visible,body:not(.night) a:focus-visible {
+  outline-color:#ffd58b;outline-offset:3px;
+}
+body:not(.night) .hero {border-color:#b6a075;box-shadow:0 14px 35px #0003;background-color:#071a39;}
+body:not(.night) .hero .glass {background:#132b5099;border-color:#bdcbe87b;color:#fff;}
+body:not(.night) .hub-title p {color:var(--gallery-muted);}
+body:not(.night) .portal button.portal-card {
+  background:#122e39;color:#fff;border-color:#56717a67;box-shadow:0 10px 24px #0003;
+}
+body:not(.night) .portal button.featured {background:#10233e;border-color:#56717a67;}
+body:not(.night) .portal button.portal-card:hover:not(:disabled) {
+  background-color:#17333d;border-color:#c49b58;box-shadow:0 15px 28px #0004;color:#fff;
+}
+body:not(.night) .portal .portTitle small {color:#c8d8dd;}
+body:not(.night) .portal .portal-action {color:#f4d18c;border-color:#c9a96f;}
+body:not(.night) .portal .featured .portTitle small {color:#e2ebfb;}
+body:not(.night) .portal .featured .portal-action {color:#ffe2a5;}
+body:not(.night) .grade-picker {
+  background:var(--gallery-panel);border-color:#55707c6d;box-shadow:var(--elev);
+}
+body:not(.night) .grade-top button {background:#fff2;color:#fff;border-color:#fff6;}
+body:not(.night) .grade-band {background:#0d222c;border-color:#35505b;--band:#b6def5;--band-bg:#244b64;}
+body:not(.night) .grade-band.band-1 {--band:#a4f0db;--band-bg:#1d5050;}
+body:not(.night) .grade-band.band-2 {--band:#ffe1a3;--band-bg:#574728;}
+body:not(.night) .grade-band h2 {color:var(--band);}
+body:not(.night) .grade-list .grade {background:#193541;color:#f5f4ed;border-color:#48616b;}
+body:not(.night) .grade-list .grade b {background:var(--band-bg);color:var(--band);}
+body:not(.night) .grade-list .grade:hover {background:#244551;border-color:var(--band);color:#fff;}
+body:not(.night) .panel:not(.game)>.line {background:var(--gallery-panel);border-color:#55707c6d;}
+body:not(.night) .grid.trail .station {
+  background:#122e39;color:#f7f3e8;border-color:#56717a67;box-shadow:0 10px 24px #0003;
+}
+body:not(.night) .grid.trail .station:hover:not(:disabled) {background:#17333d;border-color:#d4b377;color:#fff;}
+body:not(.night) .grid.trail .station:disabled {background:#122e39;opacity:.73;}
+body:not(.night) .station-title small {color:#c0d0d5;}
+body:not(.night) .stamp {background:#0d222c;color:#ccdee4;border-color:#607985;}
+body:not(.night) .stamp.done {background:#ffdfa0;color:#5f3d12;border-color:#d4a044;}
+body:not(.night) .game {
+  background:var(--gallery-panel);color:#f7f3e8;border-color:#55707c6d;box-shadow:var(--elev);
+}
+body:not(.night) .game progress {accent-color:#f4d18c;background:#0b1c25;}
+body:not(.night) .game progress::-webkit-progress-bar {background:#0b1c25;border-radius:20px;}
+body:not(.night) .game progress::-webkit-progress-value {background:#f4d18c;border-radius:20px;}
+body:not(.night) .game .line {color:#f7f3e8;}
+body:not(.night) .game .answer {background:#193541;color:#f7f3e8;border-color:#46636e;}
+body:not(.night) .game .answer:hover:not(:disabled) {background:#244551;color:#ffe5ad;border-color:#d4b377;}
+body:not(.night) .game .answer.wrong {background:#49292c;color:#ffd2cc;border-color:#ac6b65;opacity:1;}
+body:not(.night) .game .good {background:#16463e;color:#bdf5d9;}
+body:not(.night) .game .source {background:#0c222d;color:#f8deb1;border-color:#d9b469;}
+body:not(.night) .game #hint,body:not(.night) .game #tip {color:#f4d18c;}
+body:not(.night) .game .medal {background:#0d222c;border:1px solid #d6b575;color:#f8d284;}
+body:not(.night) .heading h2 {color:#f7f3e8;}
+body:not(.night) .tale {border-color:#55707c6d;box-shadow:var(--elev);background:linear-gradient(135deg,#112f3e,#091c28);}
+body:not(.night) .tale button:not(.gold) {background:#193541;color:#f7f3e8;border-color:#46636e;}
+body:not(.night) .desk {background:var(--gallery-panel);border-color:#55707c6d;box-shadow:var(--elev);}
+body:not(.night) .desk input:not([type=range]),body:not(.night) .desk select {background:#0d222c;color:#f7f3e8;border-color:#46636e;}
+body:not(.night) .desk input[type=range] {accent-color:#f4d18c;}
+body:not(.night) .paper {background:radial-gradient(ellipse,#254653,#0b202b);}
+body:not(.night) .paper canvas {box-shadow:0 14px 26px #0005;}
+body:not(.night) .swatch button {border:3px solid #e6eceb;}
+body:not(.night) .swatch button[aria-pressed=true] {outline:3px solid #f4d18c;outline-offset:2px;}
+body:not(.night) .result {background:#112a36;color:#f7f3e8;border:1px solid #607c84;box-shadow:0 14px 35px #0005;}
+body:not(.night) .result .download {background:#f2d392;color:#1b2b3c;}
+/* Avoid a brief low-contrast flash when the selected tab changes. */
+body:not(.night) nav button {transition:box-shadow .18s ease;}

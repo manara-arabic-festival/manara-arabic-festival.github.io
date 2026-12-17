@@ -1,0 +1,38 @@
+.passwrap{gap:9px;flex-wrap:wrap}
+body #music{font:15px var(--copy)!important;border-radius:22px;background:#103858;color:#f9e7b5;border:1px solid #b28c51;padding:6px 15px}
+body #music[aria-pressed=true]{background:#fff0bf;color:#12284a}
+body .passbox h3{margin:8px auto 4px;color:inherit}
+body .passbox small{color:inherit}
+body .passbox{max-height:92dvh;overflow:auto}
+body .museum .plate,body .detail17 .plate{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;padding:0}
+body .museum .shelves button img.plate{width:clamp(46px,5vw,74px);height:auto}
+body .museum .visual .miniArt img.plate{height:100%;max-height:100%;object-fit:contain}
+body .visual .miniArt{width:auto}
+.mechanism{display:flex;justify-content:center;align-items:center;gap:12px;padding:14px;flex-wrap:wrap;background:#031f30;border-radius:16px}
+.mechanism label{flex:1 1 158px;color:#ffde98;font:19px var(--lesson)}
+.mechanism small{color:#e1f2ef;font-size:15px;line-height:1.9}
+.mechanism input{width:100%;padding:0;display:block;accent-color:#f9cf7a}
+body #area .panel.game{background:linear-gradient(150deg,#fff,#eaf7f6);border:2px solid #cce4e4;box-shadow:0 18px 68px #0003;color:#103855;border-radius:27px;max-width:825px;margin:18px auto;padding:clamp(13px,3vw,33px);--ink:#15395b;--muted:#39536b;--accent:#95621c;--navy:#163759}
+body #area .panel.game :is(h2,p,small,strong,#tip,#hint,.stamp){color:#123354}
+body #area .panel.game .source{background:#fff4d8;color:#553313;border-right:5px solid #dfa232;line-height:1.8;padding:12px 16px;margin:14px 0}
+body #area .panel.game button:not(.gold):not(.found){background:white;border:1.5px solid #a2bfce;color:#123354;box-shadow:0 3px #d9e9eb}
+body #area .game progress{accent-color:#007977;background:#cfdfeb;border-radius:12px;overflow:hidden}
+body #area .game progress::-webkit-progress-bar{background:#cfdfeb}
+body #area .game progress::-webkit-progress-value{background:linear-gradient(90deg,#28b59c,#096581)}
+body #area .panel.game button:not(.gold):enabled:is(:hover,:focus-visible){background:#d6f5f3;border-color:#15877d}
+body #area .panel.game button.wrong:disabled{background:#ffe9e2;border-color:#ca735d;color:#893422;opacity:1}
+body #area .panel.game .good{background:#d2f5e9;color:#085449}
+body #area .panel.game .stamp{background:white;border-color:#85adbd}
+body #area .panel.game .medal{color:#744312;background:#ffe3a1}
+body #area .panel.game .answer{margin:6px 0;padding:7px 12px}
+body #area .panel.game[data-age=young]{background:radial-gradient(ellipse at top left,#ffeac8,transparent 32%),linear-gradient(#f0fcff,#fffdf6)}
+body #area .panel.game[data-age=young] .answer{border-radius:26px;border-width:2px}
+body #area .panel.game[data-age=young] .answer:nth-child(2){border-color:#caace5}
+body #area .panel.game[data-age=young] .answer:nth-child(3){border-color:#e6bd73}
+.buddy,.waypoint{display:flex;gap:12px;justify-content:center;align-items:center;margin-top:10px;font:700 clamp(21px,2.1vw,26px) var(--lesson);color:#154365}
+.buddy span{padding:6px 15px;background:white;border-radius:18px 18px 0 18px;border:1px solid #95cfdb}
+.buddy b{font-size:35px}
+.waypoint{background:#faefd5;padding:6px;border-radius:30px;border:1px dashed #ac8137}
+body .game #quiz h2{margin:12px 0}
+body .game .line{flex-wrap:wrap}
+@media(max-width:520px){.buddy svg{width:65px;height:68px}.buddy b{font-size:25px}.buddy{gap:6px}.buddy span{padding:4px 9px}body #area .panel.game .line button{margin:0}body #area .panel.game .source{font-size:24px}body #area .panel.game .treasure button{margin:0}body #music{font-size:13px!important;padding:6px 9px}}

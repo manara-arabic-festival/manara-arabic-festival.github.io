@@ -1,0 +1,111 @@
+@font-face{font-family:Amiri;src:url(Amiri-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Amiri;src:url(Amiri-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Naskh;src:url(NotoNaskhArabic-Bold.ttf);font-weight:700;font-display:swap}
+:root{--heading:ManaraKufi,Arab,sans-serif;--copy:Arab,Tahoma,sans-serif;--lesson:Naskh,serif;--classic:Amiri,serif}
+body,body :is(input,select,textarea,output,small,summary,p,footer,.look,.record,.hint,.note,.tiny,.brand small,.portal small,.station small,.mtabs button,.mnav button,.stepsM button,.hero-date){font-family:var(--copy)!important;letter-spacing:normal}
+body :is(h1,h2,h3,button,.brand,.portTitle,.portal-action,.station-title,.museum .cases strong,.shelves button){font-family:var(--heading)!important;letter-spacing:normal}
+body .game #quiz :is(h2,.answer,.source,#pieces button,#tiles button,.duo button,.treasure button),body .tale p,body .museum :is(#bigWord,.wordButtons button,.excerpt b),body .game #hint,body .game #tip{font-family:var(--lesson)!important;line-height:1.95;font-weight:700}
+body .game #quiz :is(#hint,#tip){font-size:clamp(21px,2vw,25px)}
+body .game #quiz :is(#pieces button,#tiles button,.duo button,.treasure button){font-size:clamp(21px,2.2vw,27px)!important}
+body .game #quiz .source,body .tale p{font-size:clamp(23px,2.1vw,29px)}
+body.junior .game #quiz :is(h2,.answer,.source){font-size:clamp(28px,3vw,36px);line-height:2}
+body .game button{white-space:normal;overflow-wrap:anywhere}
+body .museum :is(.front p,.caseView article p,.view article p,.journeyScene article p,.dial p,#detail,.look,.magic p),body .scribePages p{font-size:calc(clamp(18px,1.4vw,21px)*var(--readFactor,1));line-height:2;overflow-wrap:anywhere}
+body .museum :is(#words,.journeyScene article p,.magic p){font-family:var(--lesson)!important;font-size:calc(clamp(22px,1.9vw,27px)*var(--readFactor,1))}
+body .museum .verse #meaning,body .museum .poetic #words,body .museum .poetic .journeyScene p,body .sample div,body .sample aside{font-family:var(--classic)!important;font-weight:400;line-height:2}
+body .museum .verse #meaning{font-size:calc(clamp(25px,2vw,32px)*var(--readFactor,1))}
+body .museum .wordButtons button{font-size:21px}
+body .museum .caseView article h2{font-size:clamp(25px,2.6vw,37px);line-height:1.6}
+body .museum .magic strong{font-size:clamp(32px,3vw,51px)}
+body .museum .magic{padding:20px 12px}
+body .museum :is(.showpiece,.visual,.magic,.journeyScene article,.caseView article,.caseView,.front,.front>div){min-width:0}
+#readerTools:not([hidden]),.fontTools,.leafTools,.bookNav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+#readerTools:not([hidden]){justify-content:space-between;margin:0 0 14px}
+#readerTools button,.bookNav button,.scribe button{background:#15353e;color:#ffe4b1;border:1px solid #d6bc8055;padding:7px 13px;min-height:42px;font-size:15px}
+#readerTools output{font-size:14px;color:#f5d590;min-width:49px;text-align:center}
+#readerTools button:disabled,.scribe button:disabled{opacity:.45;cursor:default}
+body.cinematic{background:#020c12;min-height:100dvh}
+.cinematic :is(header,footer,.passwrap,.headingM .mnav,.itinerary,.museum .note){display:none!important}
+.cinematic main{max-width:1600px;padding-block:8px 18px}
+.cinematic #readerTools{position:sticky;top:0;z-index:20;background:#020c12ed;margin-bottom:4px;padding-block:4px}
+.cinematic .museum .headingM{justify-content:flex-start}
+.cinematic .walking .visual,.cinematic .walking .visual canvas{height:clamp(320px,55dvh,700px);max-height:65dvh}
+.cinematic .library .cabinetTitle{margin:0}
+.cinematic .library .cabinetTitle h1{font-size:27px}
+.cinematic .library .cabinetTitle small{display:none}
+.cinematic .library .shelves{display:none}
+.library .cabinetTitle h1{color:#f9da97}
+.library .cabinetTitle small{color:#b8cdc9}
+.bookNav{justify-content:space-between;margin:12px auto;color:#ffdd9d;font-size:15px}
+.deskScene{position:relative;isolation:isolate;border-radius:20px;padding:clamp(30px,6vw,84px) clamp(16px,4.7vw,76px) clamp(35px,4vw,65px);background:#301e16;border:1px solid #d5b87766;box-shadow:0 18px 35px #0004;margin-bottom:24px;perspective:1700px}
+.deskScene:before,.deskScene:after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit}
+.deskScene:before{background:url(halls.webp) right top/201% 201%}
+.deskScene:after{background:linear-gradient(#170c0540,#170c05ae 50%,#100701e0),radial-gradient(ellipse farthest-side,#ffeab133,#26110340)}
+.library .caseView,.scribePages{position:relative;direction:ltr;display:grid;grid-template-columns:1fr 1fr;border:8px solid #482419;border-radius:15px 15px 10px 10px;background:#ead1a2;box-shadow:0 0 0 2px #c09751,0 0 0 5px #371a0f,0 9px 0 #200e09,0 22px 34px #130702b0;overflow:visible;transform-style:preserve-3d;color:#352619}
+.library .caseView:after,.scribePages:after{content:"";position:absolute;top:0;bottom:0;left:44%;width:12%;background:linear-gradient(90deg,transparent,#6b391024 37%,#3b1e0a70 49%,#29170cc4 50%,#63391755 54%,transparent);pointer-events:none}
+.library .caseView>*:not(.turnSheet),.scribePages>*{direction:rtl;align-self:stretch;padding:clamp(18px,2.45vw,40px);background:linear-gradient(105deg,#e9cf9d55,transparent 55%,#a5702855),radial-gradient(ellipse,#fff9e3,#f7e9c8 75%,#ead1a1);border-radius:5px;min-width:0;box-shadow:inset 0 0 22px #8e5d1c26,inset 0 0 0 7px #f3dfba,inset 0 0 0 8px #b38745,inset 0 0 0 11px #f6e7c9,inset 0 0 0 12px #b3874577}
+.library .caseView>article,.scribePages>article{display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,#88561833,transparent 14%),radial-gradient(ellipse,#fffaea,#f6e7c4);padding-right:clamp(20px,2.35vw,44px)}
+.library .showpiece{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.library .caseView article h2,.scribePages h2{color:#153f44}
+.library .caseView :is(small,a,strong,.record summary,.record dd,.record dt,.record,.shelfmark){color:#6d3918}
+.library .caseView article>small{font-size:14px}
+.library .caseView .record summary{border-color:#b29261}
+.library .caseView .record dt{font-weight:bold}
+.library .caseView .record dd{margin:0;overflow-wrap:anywhere}
+.library .caseView #words{margin-block:12px;color:#2b2118}
+.library .caseView .look{background:#b0803418;border-color:#9f6a2a;color:#51351d;font-size:calc(16px*var(--readFactor));margin:0;padding:10px 12px}
+.look b{display:block;color:#793e1a}
+.fleur{color:#ab782c;text-align:center;margin:7px auto}
+.night .library .caseView button:not(#primary){background:#12454a;color:#fff4db;border-color:#bca57a;padding:7px 11px;font-size:14px;min-height:42px}
+.night .library .caseView button[aria-pressed=true]{background:#75451d!important}
+.library .caseView .mrow,.leafTools{gap:7px;justify-content:center;margin:0}
+.library #primary{border:5px solid #392119;border-radius:3px;box-shadow:0 0 0 2px #cba155,0 7px 14px #54320c44;min-height:210px;background:#201a14;transform:none}
+.library #primary img{height:clamp(315px,48vh,575px);padding:12px;display:block;filter:none}
+.library #primary .badge{color:#fff3cc;pointer-events:none}
+.library #originLabel{text-align:center;font-size:13px}
+.glassView{pointer-events:none;position:absolute;width:min(165px,44vw);aspect-ratio:1;box-shadow:0 3px 16px #0009,inset 0 0 18px #0004,0 0 0 2px #372416;border-radius:50%;background-color:#23170f;border:4px solid #f1cd83;background-repeat:no-repeat}
+.turnSheet{position:absolute;inset:0 50% 0 0;transform-origin:right;z-index:4;pointer-events:none;background:linear-gradient(90deg,#ead2aa,#fff3d3 50%,#d1b178);border:6px double #b99553;animation:leafTurn .64s ease-in-out both}
+.turnSheet.backward{inset:0 0 0 50%;transform-origin:left;animation-name:leafBack}
+@keyframes leafTurn{from{transform:rotateY(0)}85%{opacity:1}to{transform:rotateY(179deg);opacity:0}}
+@keyframes leafBack{from{transform:rotateY(0)}85%{opacity:1}to{transform:rotateY(-179deg);opacity:0}}
+.scribePages{direction:rtl;text-align:right;margin:15px auto 23px}
+.scribePages .sample{display:flex;align-items:center;justify-content:center;position:relative;padding:clamp(20px,3vw,42px);min-height:330px}
+.sample div{border:4px double #987442;padding:45px 15px;text-align:center;font-size:clamp(21px,2.1vw,31px);width:100%;animation:inkIn .48s ease-out}
+@keyframes inkIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sample aside{color:#8a3822;font-size:21px;padding-inline-end:9px;flex:none;transform:rotate(6deg)}
+.redInk{color:#8d3321}
+.scribePages small{color:#825221}
+@media(max-width:990px){
+ .library .caseView,.scribePages{display:flex;flex-direction:column}
+ .library .caseView:after,.scribePages:after{display:none}
+ .library .caseView>.showpiece{margin:0;max-width:none}
+ .library .caseView>article{border-top:3px double #966f3b}
+ .library #primary img{height:clamp(270px,41vh,420px)}
+ .deskScene{padding:35px 10px 20px}
+ .library .caseView{border-width:4px}
+ .scribePages .sample{min-height:225px}
+ .turnSheet,.turnSheet.backward{inset:0;transform-origin:right}
+ .turnSheet.backward{transform-origin:left}
+ .cinematic .walking .visual,.cinematic .walking .visual canvas{height:clamp(210px,31vh,330px)}
+}
+@media(max-width:600px){
+ #readerTools button,.bookNav button{padding:6px 8px;font-size:14px}
+ .bookNav span{order:-1;width:100%;text-align:center}
+ .night .library .caseView button:not(#primary){font-size:13px;padding:6px 8px}
+ .library .caseView .record dl{display:block}
+ .library .shelves.four{grid-template-columns:1fr}
+ .library .caseView .mrow{flex-wrap:wrap}
+ .library .showpiece .leafTools button{flex:1;white-space:nowrap}
+ .library #primary img{height:285px}
+ .deskScene{padding:27px 6px 14px}
+ .library .caseView>*:not(.turnSheet){padding:18px}
+ .library .shelves.four button{justify-content:start!important}
+ .library .shelves.four small{display:block}
+ .library .caseView article small{overflow-wrap:anywhere}
+ .library .shelfmark{font-size:14px}
+ .library .caseView .record dd{margin-bottom:8px}
+ .library .caseView .record{font-size:15px}
+ .cinematic .library .cabinetTitle h1{font-size:22px}
+ .scribePages .sample{padding:14px}
+ .scribePages .sample div{padding:21px 4px}
+}
